@@ -6,6 +6,7 @@
 ### Now
 
 - **Undergraduate Intern**, Visual Intelligence Lab, Hansung University
+- **R&D Intern**, Bin-Picking Vision, Futurex AI Business Division
 
 ### Awards
 
