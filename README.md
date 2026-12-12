@@ -7,6 +7,11 @@
 
 - **Undergraduate Intern**, Visual Intelligence Lab, Hansung University
 
+### Publications
+
+- **An Integrated Scan-to-CAD Pipeline for RGB Image-Based S²-2DGS 3D Reconstruction and CAD Registration**  
+  S. Seo\*, J. Park\*, **J. Choi**, and H. Oh (Corr.) · Journal of the Institute of Electronics and Information Engineers (IEIE), 2026 (\*Equal contribution)
+
 ### Awards
 
 - **1st Place** · Industry-Linked AI Capstone Design Competition, FaceGuard (Hansung Univ., 2026)
