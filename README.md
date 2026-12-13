@@ -3,7 +3,7 @@
   <img alt="CHOI JIYONG — Computer Vision · Generative AI" src="assets/name-light.svg" width="420">
 </picture>
 
-[yongyong.org](https://yongyong.org) · [CV](https://yongyong.org/cv/) · [Paper reviews](https://yongyong.org/blog/)
+[yongyong.org](https://yongyong.org) · [CV](https://yongyong.org/cv.pdf)
 
 ### Now
 
